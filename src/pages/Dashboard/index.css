@@ -1,0 +1,74 @@
+@reference "../../index.css";
+
+/* ---------------------------------------------------------------------------
+   TEXTBOOK TIP: TAILWIND V4 REFERENCE DIRECTIVE
+   In Tailwind CSS v4, we use the `@reference` directive to import utility and theme
+   definitions from our main CSS file so they can be used here without duplicate code.
+   --------------------------------------------------------------------------- */
+
+/* Dashboard specific styles */
+
+.bento-card {
+  height: 100%;
+}
+
+.device-image-wrapper {
+  perspective: 1200px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  transform-style: preserve-3d;
+  height: 200px; /* Consistent height for image area */
+}
+
+.device-image-placeholder {
+  width: 100%;
+  height: 100%;
+  background: rgba(15, 23, 42, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  transform-style: preserve-3d;
+}
+
+.device-image-placeholder::after {
+  content: '';
+  position: absolute;
+  width: 140px;
+  height: 140px;
+  background: rgba(56, 189, 248, 0.2);
+  filter: blur(40px);
+  z-index: -1;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.bento-card:hover .device-image-placeholder::after {
+  opacity: 1;
+}
+
+.bento-card:hover .device-image-placeholder {
+  transform: translateY(-5px) rotateY(-8deg) rotateX(8deg);
+  background: rgba(30, 41, 59, 0.5);
+  border-color: rgba(56, 189, 248, 0.3);
+}
+
+.device-image {
+  width: 85%;
+  height: 85%;
+  object-fit: contain;
+  filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.5));
+  transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+  transform: translateZ(30px);
+}
+
+.bento-card:hover .device-image {
+  filter: drop-shadow(0 25px 35px rgba(0, 0, 0, 0.8)) drop-shadow(0 0 15px rgba(56, 189, 248, 0.3));
+  transform: scale(1.1) translateZ(60px);
+}

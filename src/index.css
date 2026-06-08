@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+/* ---------------------------------------------------------------------------
+   TEXTBOOK TIP: DYNAMIC TAILWIND COLORS
+   We "trick" Tailwind into thinking 'emerald' is our custom variable! 
+   This means everywhere we wrote 'text-emerald-400', it will automatically 
+   change to pink when we switch to the Cyberpunk theme, without us having to 
+   change a single line of React code!
+   --------------------------------------------------------------------------- */
+@theme {
+  --color-emerald-400: var(--accent-400);
+  --color-emerald-500: var(--accent-500);
+  --color-emerald-600: var(--accent-600);
+  --color-emerald-900: var(--accent-900);
+  --color-emerald-950: var(--accent-950);
+}
+/* ---------------------------------------------------------------------------
+   TEXTBOOK TIP: CSS VARIABLES FOR THEMES
+   By defining variables based on a class name (like .theme-cyberpunk),
+   we can instantly change the entire background and colors of our app simply
+   by changing one class on the <body> tag!
+   --------------------------------------------------------------------------- */
+
+/* 1. Theme: Emerald (Default) */
+:root, .theme-emerald {
+  --bg-color: rgba(5, 5, 10, 1);
+  --mesh-1: rgba(30, 20, 80, 0.4);
+  --mesh-2: rgba(20, 120, 80, 0.3); /* Emerald tint */
+  --mesh-3: rgba(10, 80, 50, 0.4);
+  --mesh-center: rgba(10, 20, 15, 1);
+  --text-main: #e2e8f0;
+  
+  /* The Emerald UI Colors */
+  --accent-400: #34d399; 
+  --accent-500: #10b981;
+  --accent-600: #059669;
+  --accent-900: #064e3b;
+  --accent-950: #022c22;
+}
+
+/* 2. Theme: Cyberpunk */
+.theme-cyberpunk {
+  --bg-color: rgba(10, 5, 15, 1);
+  --mesh-1: rgba(120, 20, 180, 0.4); /* Purple */
+  --mesh-2: rgba(220, 20, 120, 0.3); /* Hot pink */
+  --mesh-3: rgba(80, 10, 150, 0.4);
+  --mesh-center: rgba(20, 10, 30, 1);
+  
+  /* The Cyberpunk UI Colors (Pinks) */
+  --accent-400: #f472b6; 
+  --accent-500: #ec4899;
+  --accent-600: #db2777;
+  --accent-900: #831843;
+  --accent-950: #500724;
+}
+
+/* 3. Theme: Obsidian (Ultra Dark) */
+.theme-obsidian {
+  --bg-color: rgba(2, 2, 2, 1);
+  --mesh-1: rgba(40, 40, 40, 0.4); /* Gray */
+  --mesh-2: rgba(60, 60, 60, 0.3);
+  --mesh-3: rgba(20, 20, 20, 0.4);
+  --mesh-center: rgba(10, 10, 10, 1);
+  
+  /* The Obsidian UI Colors (Sleek Slate/White) */
+  --accent-400: #f8fafc; 
+  --accent-500: #e2e8f0;
+  --accent-600: #cbd5e1;
+  --accent-900: #334155;
+  --accent-950: #0f172a;
+}
+
+/* --- BASE STYLES --- */
+body {
+  /* Using the CSS variables we defined above to draw the mesh gradient */
+  background:
+    radial-gradient(at 0% 0%, var(--mesh-1) 0, transparent 50%),
+    radial-gradient(at 50% 0%, var(--mesh-2) 0, transparent 50%),
+    radial-gradient(at 100% 0%, var(--mesh-3) 0, transparent 50%),
+    radial-gradient(at 50% 50%, var(--mesh-center) 0, transparent 100%),
+    var(--bg-color);
+  background-attachment: fixed;
+  color: var(--text-main);
+  font-family: "Inter", system-ui, sans-serif;
+  
+  /* Smoothly animate background color changes when switching themes! */
+  transition: background 0.7s ease-in-out; 
+}
+
+/* --- COMPONENTS / CUSTOM UTILITIES --- */
+.bento-box {
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+.bento-card {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  aspect-ratio: 3/4;
+}
+
+.scissor-cut {
+  clip-path: polygon(10% 0%, 90% 0%, 100% 10%, 100% 90%, 90% 100%, 10% 100%, 0% 90%, 0% 10%);
+  transition: all 0.5s ease;
+}

@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "oneplus-15",
+    "name": "OnePlus 15",
+    "brand": "OnePlus",
+    "price": 72999,
+    "category": "Premium",
+    "launched_in_india": true,
+    "image": "https://i.pinimg.com/736x/2c/66/2a/2c662a2289c13fea2edac2bc73269597.jpg",
+    "specs": {
+      "display_type": "6.78-inch LTPO AMOLED, 165Hz",
+      "cpu_tier": "Snapdragon 8 Elite Gen 5",
+      "npu_tops": 90,
+      "battery_mah": 7300,
+      "charging_w": 120,
+      "camera_mp": 50,
+      "camera_setup": "50MP Main (Sony IMX906) + 50MP UW (OV50D) + 50MP Telephoto (S5KJN5, 3.5x)",
+      "ram_gb": 12
+    },
+    "scores": {
+      "antutu": 3850000,
+      "geekbench_multi": 10500,
+      "dxomark": 148
+    }
+  },
+  {
+    "id": "oneplus-nord-5",
+    "name": "OnePlus Nord 5",
+    "brand": "OnePlus",
+    "price": 29999,
+    "category": "Mid",
+    "launched_in_india": true,
+    "image": "https://i.pinimg.com/1200x/93/08/f7/9308f71342f0b806bad16e4afad5de39.jpg",
+    "specs": {
+      "display_type": "6.74-inch Fluid AMOLED, 120Hz",
+      "cpu_tier": "Snapdragon 8s Gen 3",
+      "npu_tops": 45,
+      "battery_mah": 6800,
+      "charging_w": 80,
+      "camera_mp": 50,
+      "camera_setup": "50MP Main (Sony LYT-700) + 8MP UW",
+      "ram_gb": 8
+    },
+    "scores": {
+      "antutu": 1550000,
+      "geekbench_multi": 5200,
+      "dxomark": 120
+    }
+  },
+  {
+    "id": "oneplus-nord-ce5",
+    "name": "OnePlus Nord CE5",
+    "brand": "OnePlus",
+    "price": 24999,
+    "category": "Budget",
+    "launched_in_india": true,
+    "image": "https://i.pinimg.com/736x/91/84/33/918433032c5183d853da6244c8542556.jpg",
+    "specs": {
+      "display_type": "6.77-inch AMOLED, 120Hz",
+      "cpu_tier": "MediaTek Dimensity 8350 Apex",
+      "npu_tops": 35,
+      "battery_mah": 7100,
+      "charging_w": 80,
+      "camera_mp": 50,
+      "camera_setup": "50MP Main (Sony LYT-600) + 8MP UW",
+      "ram_gb": 8
+    },
+    "scores": {
+      "antutu": 1200000,
+      "geekbench_multi": 4100,
+      "dxomark": 115
+    }
+  },
+  {
+    "id": "iqoo-15",
+    "name": "iQOO 15",
+    "brand": "iQOO",
+    "price": 72998,
+    "category": "Premium",
+    "launched_in_india": true,
+    "image": "https://i.pinimg.com/736x/ca/e7/c3/cae7c3a6bb50f83ba584b80ff19437e3.jpg",
+    "specs": {
+      "display_type": "6.85-inch Samsung 2K M14 LEAD OLED, 144Hz",
+      "cpu_tier": "Snapdragon 8 Elite Gen 5",
+      "npu_tops": 90,
+      "battery_mah": 7000,
+      "charging_w": 120,
+      "camera_mp": 50,
+      "camera_setup": "50MP Main (Sony IMX921) + 50MP UW + 50MP Telephoto (Sony IMX882, 3X)",
+      "ram_gb": 12
+    },
+    "scores": {
+      "antutu": 3820464,
+      "geekbench_multi": 9993,
+      "dxomark": 146
+    }
+  },
+  {
+    "id": "iqoo-15-ultra",
+    "name": "iQOO 15 Ultra",
+    "brand": "iQOO",
+    "price": 99990,
+    "category": "Flagship",
+    "launched_in_india": true,
+    "image": "https://i.pinimg.com/1200x/c6/ec/59/c6ec597eaf18c73260228a2ff29fdaaa.jpg",
+    "specs": {
+      "display_type": "6.85-inch AMOLED, 144Hz",
+      "cpu_tier": "Snapdragon 8 Elite Gen 5",
+      "npu_tops": 90,
+      "battery_mah": 7400,
+      "charging_w": 120,
+      "camera_mp": 50,
+      "camera_setup": "50MP Main + 50MP UW + 50MP Periscope (Sony IMX882, 3X)",
+      "ram_gb": 16
+    },
+    "scores": {
+      "antutu": 3890000,
+      "geekbench_multi": 10250,
+      "dxomark": 151
+    }
+  },
+  {
+    "id": "iqoo-neo-10",
+    "name": "iQOO Neo 10",
+    "brand": "iQOO",
+    "price": 31999,
+    "category": "Mid",
+    "launched_in_india": true,
+    "image": "https://i.pinimg.com/736x/41/a7/f8/41a7f88510bd00b975a3ad8f52d4ad41.jpg",
+    "specs": {
+      "display_type": "6.78-inch 1.5K AMOLED, 144Hz",
+      "cpu_tier": "Snapdragon 8s Gen 4",
+      "npu_tops": 55,
+      "battery_mah": 7000,
+      "charging_w": 120,
+      "camera_mp": 50,
+      "camera_setup": "50MP Main + 8MP UW",
+      "ram_gb": 8
+    },
+    "scores": {
+      "antutu": 2800000,
+      "geekbench_multi": 7500,
+      "dxomark": 130
+    }
+  },
+  {
+    "id": "iqoo-neo-10r",
+    "name": "iQOO Neo 10R",
+    "brand": "iQOO",
+    "price": 26999,
+    "category": "Budget",
+    "launched_in_india": true,
+    "image": "https://i.pinimg.com/736x/b6/42/a9/b642a9b3c8bb73d507e3f743c221f0a1.jpg",
+    "specs": {
+      "display_type": "6.78-inch 1.5K AMOLED, 144Hz",
+      "cpu_tier": "Snapdragon 8s Gen 3",
+      "npu_tops": 45,
+      "battery_mah": 6400,
+      "charging_w": 80,
+      "camera_mp": 50,
+      "camera_setup": "50MP Main + 8MP UW",
+      "ram_gb": 8
+    },
+    "scores": {
+      "antutu": 1580000,
+      "geekbench_multi": 5400,
+      "dxomark": 122
+    }
+  },
+  {
+    "id": "apple-iphone-17-pro-max",
+    "name": "iPhone 17 Pro Max",
+    "brand": "Apple",
+    "price": 149900,
+    "category": "Flagship",
+    "launched_in_india": true,
+    "image": "https://i.pinimg.com/736x/ef/85/c2/ef85c28d80cc240bff990f2376b763ab.jpg",
+    "specs": {
+      "display_type": "6.9-inch OLED LTPO (ProMotion), 120Hz",
+      "cpu_tier": "Apple A19 Pro",
+      "npu_tops": 45,
+      "battery_mah": 4832,
+      "charging_w": 40,
+      "camera_mp": 48,
+      "camera_setup": "48MP Main + 48MP UW + 48MP Telephoto (4x)",
+      "ram_gb": 12
+    },
+    "scores": {
+      "antutu": 3400000,
+      "geekbench_multi": 10800,
+      "dxomark": 158
+    }
+  },
+  {
+    "id": "apple-iphone-17-pro",
+    "name": "iPhone 17 Pro",
+    "brand": "Apple",
+    "price": 134900,
+    "category": "Flagship",
+    "launched_in_india": true,
+    "image": "https://i.pinimg.com/736x/18/4d/c5/184dc5e6b36b9e5b81e3f2dad80cfd89.jpg",
+    "specs": {
+      "display_type": "6.3-inch OLED LTPO (ProMotion), 120Hz",
+      "cpu_tier": "Apple A19 Pro",
+      "npu_tops": 45,
+      "battery_mah": 3800,
+      "charging_w": 35,
+      "camera_mp": 48,
+      "camera_setup": "48MP Main + 48MP UW + 48MP Telephoto (3x)",
+      "ram_gb": 12
+    },
+    "scores": {
+      "antutu": 3350000,
+      "geekbench_multi": 10600,
+      "dxomark": 156
+    }
+  },
+  {
+    "id": "apple-iphone-17",
+    "name": "iPhone 17",
+    "brand": "Apple",
+    "price": 79900,
+    "category": "Premium",
+    "launched_in_india": true,
+    "image": "https://i.pinimg.com/1200x/72/cf/f5/72cff5f64d1ef3c215164e581a76d21e.jpg",
+    "specs": {
+      "display_type": "6.1-inch Super Retina XDR OLED, 60Hz",
+      "cpu_tier": "Apple A18",
+      "npu_tops": 35,
+      "battery_mah": 3500,
+      "charging_w": 30,
+      "camera_mp": 48,
+      "camera_setup": "48MP Main + 24MP UW",
+      "ram_gb": 8
+    },
+    "scores": {
+      "antutu": 2500000,
+      "geekbench_multi": 8200,
+      "dxomark": 145
+    }
+  },
+  {
+    "id": "samsung-galaxy-s26-ultra",
+    "name": "Samsung Galaxy S26 Ultra",
+    "brand": "Samsung",
+    "price": 121000,
+    "category": "Flagship",
+    "launched_in_india": true,
+    "image": "https://i.pinimg.com/736x/2a/ad/77/2aad77f3298ce6242b109de67cc1f934.jpg",
+    "specs": {
+      "display_type": "6.9-inch Dynamic AMOLED 2X QHD+, 120Hz",
+      "cpu_tier": "Snapdragon 8 Elite Gen 5 for Galaxy",
+      "npu_tops": 90,
+      "battery_mah": 5000,
+      "charging_w": 60,
+      "camera_mp": 200,
+      "camera_setup": "200MP Main + 50MP UW + 50MP Periscope (5x) + 10MP Telephoto (3x)",
+      "ram_gb": 12
+    },
+    "scores": {
+      "antutu": 3761149,
+      "geekbench_multi": 10846,
+      "dxomark": 155
+    }
+  },
+  {
+    "id": "samsung-galaxy-s26-plus",
+    "name": "Samsung Galaxy S26 Plus",
+    "brand": "Samsung",
+    "price": 94999,
+    "category": "Flagship",
+    "launched_in_india": true,
+    "image": "https://i.pinimg.com/736x/20/67/5e/20675e3b1ddcff071791e65aa04b3e0a.jpg",
+    "specs": {
+      "display_type": "6.7-inch Dynamic AMOLED 2X, 120Hz",
+      "cpu_tier": "Exynos 2600",
+      "npu_tops": 80,
+      "battery_mah": 4900,
+      "charging_w": 45,
+      "camera_mp": 50,
+      "camera_setup": "50MP Main + 12MP UW + 10MP Telephoto (3x)",
+      "ram_gb": 12
+    },
+    "scores": {
+      "antutu": 3200000,
+      "geekbench_multi": 9800,
+      "dxomark": 148
+    }
+  },
+  {
+    "id": "samsung-galaxy-s26",
+    "name": "Samsung Galaxy S26",
+    "brand": "Samsung",
+    "price": 79999,
+    "category": "Premium",
+    "launched_in_india": true,
+    "image": "https://i.pinimg.com/736x/0d/5f/93/0d5f93307cfc6a2e910d01c4bbccbfcb.jpg",
+    "specs": {
+      "display_type": "6.2-inch Dynamic AMOLED 2X, 120Hz",
+      "cpu_tier": "Exynos 2600",
+      "npu_tops": 80,
+      "battery_mah": 4200,
+      "charging_w": 45,
+      "camera_mp": 50,
+      "camera_setup": "50MP Main + 12MP UW + 10MP Telephoto (3x)",
+      "ram_gb": 8
+    },
+    "scores": {
+      "antutu": 3100000,
+      "geekbench_multi": 9500,
+      "dxomark": 146
+    }
+  },
+  {
+    "id": "google-pixel-10-pro-xl",
+    "name": "Google Pixel 10 Pro XL",
+    "brand": "Google",
+    "price": 116999,
+    "category": "Flagship",
+    "launched_in_india": true,
+    "image": "https://i.pinimg.com/736x/5e/00/7d/5e007decd97fac4841b1c070e3d72894.jpg",
+    "specs": {
+      "display_type": "6.8-inch Super Actua LTPO OLED, 120Hz",
+      "cpu_tier": "Google Tensor G5",
+      "npu_tops": 100,
+      "battery_mah": 5100,
+      "charging_w": 37,
+      "camera_mp": 50,
+      "camera_setup": "50MP Main + 48MP UW + 48MP Periscope (5x)",
+      "ram_gb": 16
+    },
+    "scores": {
+      "antutu": 2100000,
+      "geekbench_multi": 7800,
+      "dxomark": 157
+    }
+  },
+  {
+    "id": "samsung-galaxy-s24-fe",
+    "name": "Samsung Galaxy S24 FE",
+    "brand": "Samsung",
+    "price": 59999,
+    "category": "Premium",
+    "launched_in_india": true,
+    "image": "https://i.pinimg.com/736x/41/0f/98/410f986374baad91b914290343aa8b22.jpg",
+    "specs": {
+      "display_type": "6.7-inch Dynamic AMOLED 2X, 120Hz",
+      "cpu_tier": "Exynos 2400e",
+      "npu_tops": 44,
+      "battery_mah": 4700,
+      "charging_w": 25,
+      "camera_mp": 50,
+      "camera_setup": "50MP Main (OIS) + 12MP UW + 8MP Telephoto",
+      "ram_gb": 8
+    },
+    "scores": {
+      "antutu": 1150000,
+      "geekbench_multi": 4100,
+      "dxomark": 133
+    }
+  },
+  {
+    "id": "motorola-edge-50-fusion",
+    "name": "Motorola Edge 50 Fusion",
+    "brand": "Motorola",
+    "price": 22999,
+    "category": "Midrange",
+    "launched_in_india": true,
+    "image": "https://i.pinimg.com/736x/b2/2f/bd/b22fbdec3458eaae26610dab9985379e.jpg",
+    "specs": {
+      "display_type": "6.67-inch pOLED, 144Hz",
+      "cpu_tier": "Snapdragon 7s Gen 2",
+      "npu_tops": 30,
+      "battery_mah": 5000,
+      "charging_w": 68,
+      "camera_mp": 50,
+      "camera_setup": "50MP Main (OIS) + 13MP UW",
+      "ram_gb": 8
+    },
+    "scores": {
+      "antutu": 600000,
+      "geekbench_multi": 2800,
+      "dxomark": 112
+    }
+  },
+  {
+    "id": "iqoo-z10x",
+    "name": "iQOO Z10x",
+    "brand": "iQOO",
+    "price": 13499,
+    "category": "Budget",
+    "launched_in_india": true,
+    "image": "https://i.pinimg.com/736x/79/fd/15/79fd1572b7c34d121db02ffa58758247.jpg",
+    "specs": {
+      "display_type": "6.72-inch IPS LCD, 120Hz",
+      "cpu_tier": "MediaTek Dimensity 7300",
+      "npu_tops": 24,
+      "battery_mah": 6500,
+      "charging_w": 44,
+      "camera_mp": 50,
+      "camera_setup": "50MP Main + 2MP Depth",
+      "ram_gb": 6
+    },
+    "scores": {
+      "antutu": 650000,
+      "geekbench_multi": 2900,
+      "dxomark": 105
+    }
+  },
+  {
+    "id": "google-pixel-10-pro",
+    "name": "Google Pixel 10 Pro",
+    "brand": "Google",
+    "price": 99999,
+    "category": "Flagship",
+    "launched_in_india": true,
+    "image": "https://i.pinimg.com/736x/d7/73/ff/d773ffe83a70125ed95d1f578a7b9bec.jpg",
+    "specs": {
+      "display_type": "6.3-inch Super Actua LTPO OLED, 120Hz",
+      "cpu_tier": "Google Tensor G5",
+      "npu_tops": 100,
+      "battery_mah": 4700,
+      "charging_w": 30,
+      "camera_mp": 50,
+      "camera_setup": "50MP Main + 48MP UW + 48MP Periscope (5x)",
+      "ram_gb": 16
+    },
+    "scores": {
+      "antutu": 2080000,
+      "geekbench_multi": 7700,
+      "dxomark": 157
+    }
+  },
+  {
+    "id": "google-pixel-10",
+    "name": "Google Pixel 10",
+    "brand": "Google",
+    "price": 75999,
+    "category": "Premium",
+    "launched_in_india": true,
+    "image": "https://i.pinimg.com/736x/50/f3/52/50f35286875f87f6f007151d63812ed4.jpg",
+    "specs": {
+      "display_type": "6.3-inch Actua OLED, 120Hz",
+      "cpu_tier": "Google Tensor G5",
+      "npu_tops": 100,
+      "battery_mah": 4600,
+      "charging_w": 27,
+      "camera_mp": 50,
+      "camera_setup": "50MP Main + 48MP UW",
+      "ram_gb": 12
+    },
+    "scores": {
+      "antutu": 2050000,
+      "geekbench_multi": 7600,
+      "dxomark": 150
+    }
+  },
+  {
+    "id": "xiaomi-17-ultra",
+    "name": "Xiaomi 17 Ultra",
+    "brand": "Xiaomi",
+    "price": 139999,
+    "category": "Flagship",
+    "launched_in_india": true,
+    "image": "https://i.pinimg.com/736x/ac/4b/a6/ac4ba6e59e0f2155fd46f4072ae280d6.jpg",
+    "specs": {
+      "display_type": "6.73-inch WQHD+ AMOLED LTPO, 120Hz",
+      "cpu_tier": "Snapdragon 8 Elite Gen 5",
+      "npu_tops": 90,
+      "battery_mah": 5400,
+      "charging_w": 90,
+      "camera_mp": 50,
+      "camera_setup": "50MP Main (1-inch) + 50MP UW + 50MP Telephoto (3.2x) + 50MP Periscope (5x)",
+      "ram_gb": 16
+    },
+    "scores": {
+      "antutu": 3810000,
+      "geekbench_multi": 10300,
+      "dxomark": 158
+    }
+  },
+  {
+    "id": "vivo-x300-ultra",
+    "name": "Vivo X300 Ultra",
+    "brand": "Vivo",
+    "price": 159999,
+    "category": "Flagship",
+    "launched_in_india": true,
+    "image": "https://i.pinimg.com/736x/9b/7d/11/9b7d1170b53723824da4d9b3a11106e0.jpg",
+    "specs": {
+      "display_type": "6.78-inch E7 AMOLED LTPO, 120Hz",
+      "cpu_tier": "Snapdragon 8 Elite Gen 5",
+      "npu_tops": 90,
+      "battery_mah": 5500,
+      "charging_w": 80,
+      "camera_mp": 50,
+      "camera_setup": "50MP Main (1-inch) + 50MP UW + 200MP Periscope (4.3x)",
+      "ram_gb": 16
+    },
+    "scores": {
+      "antutu": 3790000,
+      "geekbench_multi": 10200,
+      "dxomark": 159
+    }
+  },
+  {
+    "id": "vivo-x300-pro",
+    "name": "Vivo X300 Pro",
+    "brand": "Vivo",
+    "price": 109998,
+    "category": "Flagship",
+    "launched_in_india": true,
+    "image": "https://i.pinimg.com/736x/f6/d5/02/f6d5025476db1089832ea24987b09e92.jpg",
+    "specs": {
+      "display_type": "6.78-inch AMOLED LTPO, 120Hz",
+      "cpu_tier": "MediaTek Dimensity 9500",
+      "npu_tops": 85,
+      "battery_mah": 5400,
+      "charging_w": 100,
+      "camera_mp": 50,
+      "camera_setup": "50MP Main + 50MP UW + 50MP Periscope (3x)",
+      "ram_gb": 16
+    },
+    "scores": {
+      "antutu": 3500000,
+      "geekbench_multi": 9800,
+      "dxomark": 154
+    }
+  },
+  {
+    "id": "samsung-galaxy-z-tri-fold",
+    "name": "Samsung Galaxy Z Tri Fold",
+    "brand": "Samsung",
+    "price": 219990,
+    "category": "Flagship",
+    "launched_in_india": true,
+    "image": "https://i.pinimg.com/736x/c9/8a/4d/c98a4dc742bdb7f8b4aaaaa94ae6da62.jpg",
+    "specs": {
+      "display_type": "10.2-inch Tri-Fold Dynamic AMOLED 2X, 120Hz (Inner)",
+      "cpu_tier": "Snapdragon 8 Elite Gen 5",
+      "npu_tops": 90,
+      "battery_mah": 5600,
+      "charging_w": 45,
+      "camera_mp": 50,
+      "camera_setup": "50MP Main + 50MP UW + 12MP Telephoto",
+      "ram_gb": 16
+    },
+    "scores": {
+      "antutu": 3650000,
+      "geekbench_multi": 9900,
+      "dxomark": 142
+    }
+  },
+  {
+    "id": "motorola-razr-60-ultra",
+    "name": "Motorola Razr 60 Ultra",
+    "brand": "Motorola",
+    "price": 77990,
+    "category": "Premium",
+    "launched_in_india": true,
+    "image": "https://i.pinimg.com/1200x/de/06/45/de0645dc74c3f367e86182d8d41d9f88.jpg",
+    "specs": {
+      "display_type": "6.9-inch pOLED 165Hz (Inner), 4.0-inch pOLED (Cover)",
+      "cpu_tier": "Snapdragon 8s Gen 3",
+      "npu_tops": 45,
+      "battery_mah": 4200,
+      "charging_w": 45,
+      "camera_mp": 50,
+      "camera_setup": "50MP Main + 50MP Telephoto (2x)",
+      "ram_gb": 12
+    },
+    "scores": {
+      "antutu": 1600000,
+      "geekbench_multi": 5400,
+      "dxomark": 133
+    }
+  },
+  {
+    "id": "realme-gt-7t",
+    "name": "Realme GT 7T",
+    "brand": "Realme",
+    "price": 29999,
+    "category": "Mid",
+    "launched_in_india": true,
+    "image": "https://i.pinimg.com/1200x/f2/86/b5/f286b554fa5699a281cbcca170eefcd4.jpg",
+    "specs": {
+      "display_type": "6.74-inch 1.5K AMOLED, 144Hz",
+      "cpu_tier": "Snapdragon 7+ Gen 3",
+      "npu_tops": 40,
+      "battery_mah": 5500,
+      "charging_w": 100,
+      "camera_mp": 50,
+      "camera_setup": "50MP Main + 8MP UW",
+      "ram_gb": 8
+    },
+    "scores": {
+      "antutu": 1400000,
+      "geekbench_multi": 4900,
+      "dxomark": 118
+    }
+  },
+  {
+    "id": "motorola-edge-60-pro",
+    "name": "Motorola Edge 60 Pro",
+    "brand": "Motorola",
+    "price": 29290,
+    "category": "Mid",
+    "launched_in_india": true,
+    "image": "https://i.pinimg.com/736x/d2/75/aa/d275aa092c0b86181d60f48d67d2daf6.jpg",
+    "specs": {
+      "display_type": "6.7-inch pOLED, 144Hz",
+      "cpu_tier": "Snapdragon 7 Gen 3",
+      "npu_tops": 35,
+      "battery_mah": 5000,
+      "charging_w": 68,
+      "camera_mp": 50,
+      "camera_setup": "50MP Main + 13MP UW + 10MP Telephoto",
+      "ram_gb": 8
+    },
+    "scores": {
+      "antutu": 900000,
+      "geekbench_multi": 3400,
+      "dxomark": 125
+    }
+  },
+  {
+    "id": "poco-f7",
+    "name": "Poco F7",
+    "brand": "Poco",
+    "price": 31999,
+    "category": "Mid",
+    "launched_in_india": true,
+    "image": "https://i.pinimg.com/736x/7a/33/79/7a3379e279f47dd5a53e11d9b45ec1ca.jpg",
+    "specs": {
+      "display_type": "6.67-inch AMOLED, 120Hz",
+      "cpu_tier": "Snapdragon 8s Gen 3",
+      "npu_tops": 45,
+      "battery_mah": 5000,
+      "charging_w": 90,
+      "camera_mp": 50,
+      "camera_setup": "50MP Main (OIS) + 8MP UW + 2MP Macro",
+      "ram_gb": 8
+    },
+    "scores": {
+      "antutu": 1530000,
+      "geekbench_multi": 5100,
+      "dxomark": 115
+    }
+  },
+  {
+    "id": "redmi-note-15-pro",
+    "name": "Redmi Note 15 Pro",
+    "brand": "Xiaomi",
+    "price": 32999,
+    "category": "Mid",
+    "launched_in_india": true,
+    "image": "https://i.pinimg.com/1200x/97/24/60/972460b1642d7a326925c6839d9cdda6.jpg",
+    "specs": {
+      "display_type": "6.67-inch 1.5K AMOLED, 120Hz",
+      "cpu_tier": "MediaTek Dimensity 8200 Ultra",
+      "npu_tops": 35,
+      "battery_mah": 5200,
+      "charging_w": 120,
+      "camera_mp": 200,
+      "camera_setup": "200MP Main + 8MP UW + 2MP Macro",
+      "ram_gb": 12
+    },
+    "scores": {
+      "antutu": 950000,
+      "geekbench_multi": 3800,
+      "dxomark": 118
+    }
+  },
+  {
+    "id": "samsung-galaxy-a56",
+    "name": "Samsung Galaxy A56",
+    "brand": "Samsung",
+    "price": 39999,
+    "category": "Mid",
+    "launched_in_india": true,
+    "image": "https://i.pinimg.com/736x/af/80/cb/af80cbc0aaa1826078f8fb2a25b6029b.jpg",
+    "specs": {
+      "display_type": "6.6-inch Super AMOLED, 120Hz",
+      "cpu_tier": "Exynos 1580",
+      "npu_tops": 30,
+      "battery_mah": 5000,
+      "charging_w": 25,
+      "camera_mp": 50,
+      "camera_setup": "50MP Main + 12MP UW + 5MP Macro",
+      "ram_gb": 8
+    },
+    "scores": {
+      "antutu": 750000,
+      "geekbench_multi": 3200,
+      "dxomark": 124
+    }
+  },
+  {
+    "id": "nothing-phone-3",
+    "name": "Nothing Phone (3)",
+    "brand": "Nothing",
+    "price": 44999,
+    "category": "Mid",
+    "launched_in_india": true,
+    "image": "https://i.pinimg.com/736x/01/8f/8a/018f8adb63275f1ed917e7082373978e.jpg",
+    "specs": {
+      "display_type": "6.7-inch Flexible OLED LTPO, 120Hz",
+      "cpu_tier": "Snapdragon 8s Gen 3",
+      "npu_tops": 45,
+      "battery_mah": 5000,
+      "charging_w": 45,
+      "camera_mp": 50,
+      "camera_setup": "50MP Main + 50MP UW",
+      "ram_gb": 12
+    },
+    "scores": {
+      "antutu": 1500000,
+      "geekbench_multi": 5000,
+      "dxomark": 132
+    }
+  },
+  {
+    "id": "oppo-find-x9-pro",
+    "name": "Oppo Find X9 Pro",
+    "brand": "Oppo",
+    "price": 105999,
+    "category": "Flagship",
+    "launched_in_india": true,
+    "image": "https://i.pinimg.com/736x/b7/8d/78/b78d78d71b43c79979009dc93cd57dea.jpg",
+    "specs": {
+      "display_type": "6.82-inch AMOLED LTPO, 120Hz",
+      "cpu_tier": "MediaTek Dimensity 9500",
+      "npu_tops": 85,
+      "battery_mah": 5200,
+      "charging_w": 100,
+      "camera_mp": 50,
+      "camera_setup": "50MP Main + 50MP UW + 50MP Periscope (3x) + 50MP Periscope (6x)",
+      "ram_gb": 16
+    },
+    "scores": {
+      "antutu": 3450000,
+      "geekbench_multi": 9700,
+      "dxomark": 155
+    }
+  },
+  {
+    "id": "iqoo-z10-lite",
+    "name": "iQOO Z10 Lite",
+    "brand": "iQOO",
+    "price": 11999,
+    "category": "Budget",
+    "launched_in_india": true,
+    "image": "https://i.pinimg.com/736x/e9/1e/28/e91e28b420eb822f9b1b0a17c234d924.jpg",
+    "specs": {
+      "display_type": "6.64-inch IPS LCD, 120Hz",
+      "cpu_tier": "Snapdragon 4 Gen 3",
+      "npu_tops": 15,
+      "battery_mah": 5000,
+      "charging_w": 18,
+      "camera_mp": 50,
+      "camera_setup": "50MP Main + 2MP Depth",
+      "ram_gb": 6
+    },
+    "scores": {
+      "antutu": 420000,
+      "geekbench_multi": 1800,
+      "dxomark": 85
+    }
+  },
+  {
+    "id": "samsung-m06-5g",
+    "name": "Samsung Galaxy M06 5G",
+    "brand": "Samsung",
+    "price": 9199,
+    "category": "Budget",
+    "launched_in_india": true,
+    "image": "https://i.pinimg.com/1200x/03/bf/90/03bf90858691db35c62b4c71daa78e45.jpg",
+    "specs": {
+      "display_type": "6.7-inch PLS LCD, 90Hz",
+      "cpu_tier": "MediaTek Dimensity 6300",
+      "npu_tops": 10,
+      "battery_mah": 5000,
+      "charging_w": 15,
+      "camera_mp": 50,
+      "camera_setup": "50MP Main + 2MP Depth",
+      "ram_gb": 4
+    },
+    "scores": {
+      "antutu": 380000,
+      "geekbench_multi": 1600,
+      "dxomark": 78
+    }
+  },
+  {
+    "id": "samsung-f06-5g",
+    "name": "Samsung Galaxy F06 5G",
+    "brand": "Samsung",
+    "price": 8499,
+    "category": "Budget",
+    "launched_in_india": true,
+    "image": "https://i.pinimg.com/736x/c7/81/b0/c781b027807052b3d2f714d402e0890f.jpg",
+    "specs": {
+      "display_type": "6.7-inch PLS LCD, 90Hz",
+      "cpu_tier": "MediaTek Dimensity 6300",
+      "npu_tops": 10,
+      "battery_mah": 5000,
+      "charging_w": 15,
+      "camera_mp": 50,
+      "camera_setup": "50MP Main + 2MP Depth",
+      "ram_gb": 4
+    },
+    "scores": {
+      "antutu": 375000,
+      "geekbench_multi": 1550,
+      "dxomark": 75
+    }
+  },
+  {
+    "id": "poco-m7",
+    "name": "POCO M7",
+    "brand": "Poco",
+    "price": 9499,
+    "category": "Budget",
+    "launched_in_india": true,
+    "image": "https://i.pinimg.com/1200x/76/b2/6a/76b26a682bdfc61d0f900be94cbe7fcd.jpg",
+    "specs": {
+      "display_type": "6.88-inch IPS LCD, 90Hz",
+      "cpu_tier": "Snapdragon 4 Gen 2",
+      "npu_tops": 12,
+      "battery_mah": 5160,
+      "charging_w": 18,
+      "camera_mp": 50,
+      "camera_setup": "50MP Main + AI Lens",
+      "ram_gb": 6
+    },
+    "scores": {
+      "antutu": 410000,
+      "geekbench_multi": 1750,
+      "dxomark": 80
+    }
+  },
+  {
+    "id": "poco-c71",
+    "name": "POCO C71",
+    "brand": "Poco",
+    "price": 6499,
+    "category": "Budget",
+    "launched_in_india": true,
+    "image": "https://i.pinimg.com/736x/5f/01/ca/5f01ca62fb90470e47c6fa455e61ac86.jpg",
+    "specs": {
+      "display_type": "6.88-inch IPS LCD, 90Hz",
+      "cpu_tier": "Unisoc T7250",
+      "npu_tops": 5,
+      "battery_mah": 5200,
+      "charging_w": 10,
+      "camera_mp": 32,
+      "camera_setup": "32MP Main + Depth Sensor",
+      "ram_gb": 3
+    },
+    "scores": {
+      "antutu": 280000,
+      "geekbench_multi": 1100,
+      "dxomark": 65
+    }
+  },
+  {
+    "id": "xiaomi-redmi-14c-5g",
+    "name": "Xiaomi Redmi 14C 5G",
+    "brand": "Xiaomi",
+    "price": 9499,
+    "category": "Budget",
+    "launched_in_india": true,
+    "image": "https://i.pinimg.com/1200x/a6/c3/01/a6c301e42e649116150ab48bb8d52f33.jpg",
+    "specs": {
+      "display_type": "6.88-inch IPS LCD, 90Hz",
+      "cpu_tier": "MediaTek Dimensity 6100+",
+      "npu_tops": 10,
+      "battery_mah": 5000,
+      "charging_w": 18,
+      "camera_mp": 50,
+      "camera_setup": "50MP Main + Auxiliary Lens",
+      "ram_gb": 4
+    },
+    "scores": {
+      "antutu": 390000,
+      "geekbench_multi": 1650,
+      "dxomark": 77
+    }
+  },
+  {
+    "id": "poco-x7-pro",
+    "name": "Poco X7 Pro",
+    "brand": "Poco",
+    "price": 26999,
+    "category": "Budget",
+    "launched_in_india": true,
+    "image": "https://i.pinimg.com/1200x/87/17/0d/87170d56599bf2127dde372407a5eec6.jpg",
+    "specs": {
+      "display_type": "6.67-inch 1.5K AMOLED, 120Hz",
+      "cpu_tier": "MediaTek Dimensity 8300 Ultra",
+      "npu_tops": 38,
+      "battery_mah": 5100,
+      "charging_w": 67,
+      "camera_mp": 64,
+      "camera_setup": "64MP Main (OIS) + 8MP UW + 2MP Macro",
+      "ram_gb": 8
+    },
+    "scores": {
+      "antutu": 1450000,
+      "geekbench_multi": 4700,
+      "dxomark": 114
+    }
+  },
+  {
+    "id": "realme-15-pro-plus",
+    "name": "Realme 15 Pro+",
+    "brand": "Realme",
+    "price": 31999,
+    "category": "Mid",
+    "launched_in_india": true,
+    "image": "https://i.pinimg.com/736x/63/a7/6e/63a76ee09cb719e206b4fc41be55a09d.jpg",
+    "specs": {
+      "display_type": "6.7-inch Curved AMOLED, 120Hz",
+      "cpu_tier": "Snapdragon 7s Gen 3",
+      "npu_tops": 30,
+      "battery_mah": 7000,
+      "charging_w": 80,
+      "camera_mp": 50,
+      "camera_setup": "50MP Main + 8MP UW + 50MP Periscope (3x)",
+      "ram_gb": 12
+    },
+    "scores": {
+      "antutu": 800000,
+      "geekbench_multi": 3300,
+      "dxomark": 128
+    }
+  },
+  {
+    "id": "oneplus-15r",
+    "name": "OnePlus 15R",
+    "brand": "OnePlus",
+    "price": 42999,
+    "category": "Mid",
+    "launched_in_india": true,
+    "image": "https://i.pinimg.com/736x/30/ab/e2/30abe258eab5aff2820189d5d5604560.jpg",
+    "specs": {
+      "display_type": "6.78-inch 1.5K LTPO AMOLED, 120Hz",
+      "cpu_tier": "Snapdragon 8 Gen 3",
+      "npu_tops": 75,
+      "battery_mah": 5500,
+      "charging_w": 100,
+      "camera_mp": 50,
+      "camera_setup": "50MP Main (Sony IMX890) + 8MP UW + 2MP Macro",
+      "ram_gb": 12
+    },
+    "scores": {
+      "antutu": 2150000,
+      "geekbench_multi": 7100,
+      "dxomark": 135
+    }
+  },
+  {
+    "id": "lava-blaze-curve-5g-pro",
+    "name": "Lava Blaze Curve 5G Pro",
+    "brand": "Lava",
+    "price": 19999,
+    "category": "Budget",
+    "launched_in_india": true,
+    "image": "https://i.pinimg.com/736x/25/56/bb/2556bb32fe0a034f5bcb4de886a60008.jpg",
+    "specs": {
+      "display_type": "6.67-inch Curved AMOLED, 120Hz",
+      "cpu_tier": "MediaTek Dimensity 7050",
+      "npu_tops": 15,
+      "battery_mah": 5000,
+      "charging_w": 33,
+      "camera_mp": 64,
+      "camera_setup": "64MP Main + 8MP UW + 2MP Macro",
+      "ram_gb": 8
+    },
+    "scores": {
+      "antutu": 550000,
+      "geekbench_multi": 2400,
+      "dxomark": 98
+    }
+  },
+  {
+    "id": "motorola-edge-60-fusion",
+    "name": "Motorola Edge 60 Fusion",
+    "brand": "Motorola",
+    "price": 24999,
+    "category": "Budget",
+    "launched_in_india": true,
+    "image": "https://i.pinimg.com/1200x/03/7f/b2/037fb28f73e689c4cf4a3f9925bab117.jpg",
+    "specs": {
+      "display_type": "6.7-inch pOLED, 144Hz",
+      "cpu_tier": "Snapdragon 7s Gen 2",
+      "npu_tops": 25,
+      "battery_mah": 5000,
+      "charging_w": 68,
+      "camera_mp": 50,
+      "camera_setup": "50MP Main + 13MP UW",
+      "ram_gb": 8
+    },
+    "scores": {
+      "antutu": 620000,
+      "geekbench_multi": 2800,
+      "dxomark": 105
+    }
+  }
+]

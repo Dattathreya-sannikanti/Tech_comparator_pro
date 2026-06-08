@@ -1,0 +1,31 @@
+/* ---------------------------------------------------------------------------
+   CHATBOT STYLES
+   Futuristic, smooth transitions for our offline AI assistant dashboard.
+   --------------------------------------------------------------------------- */
+
+/* Typing animation delays */
+.delay-100 {
+  animation-delay: 0.1s;
+}
+
+.delay-200 {
+  animation-delay: 0.2s;
+}
+
+/* Scrollbar styling specifically inside chatbot */
+.chatbot-container ::-webkit-scrollbar {
+  width: 4px;
+}
+
+.chatbot-container ::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.chatbot-container ::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 99px;
+}
+
+.chatbot-container ::-webkit-scrollbar-thumb:hover {
+  background: rgba(16, 185, 129, 0.4);
+}
